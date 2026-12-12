@@ -1,0 +1,2 @@
+rule,mu,L,prefix,cycle,period,period_iterations,period_trials,feasible,repetitions,rho,rho_previous,values,inaccurate_solutions
+memory,1.0,10.0,3,0 1 2 0 2 0 2 0 2,2A 1R 2A 1R 2R 3A 2A 1R 2R 3A 2A 1R 2R 3A 2A 1R 2R 3A,9,18,True,2,0.017307202755179173,0.017879288790876594,0.687499991 0.0122920109 0.000212740325,0

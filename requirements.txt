@@ -1,0 +1,12 @@
+# Versions used for all results (Python 3.11 or later).
+# The exact verification (verify.py) needs only sympy and mpmath, the experiments numpy and scipy;
+# the numerical search for certificates and witnesses also needs cvxpy and its solvers.
+numpy==2.5.3
+scipy==1.18.1
+cvxpy==1.9.3
+clarabel==0.11.1
+scs==3.3.2
+sympy==1.14.0
+mpmath==1.3.0
+# figures of the paper (figures/ratios.py, figures/searches.py)
+matplotlib==3.11.2

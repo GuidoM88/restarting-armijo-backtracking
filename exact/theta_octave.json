@@ -1,0 +1,181 @@
+{
+ "W": 4,
+ "pieces": [
+  {
+   "certificate": "exact/octave/certificate_memory_mu1_L7.4375.json",
+   "witness": "exact/octave/witness_B_mu1.0625_L7.json",
+   "r": "5843/10000",
+   "s": "3677/5000",
+   "W": 4,
+   "u": [
+    "1",
+    "17/16"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.0625_L7.875.json",
+   "witness": "exact/octave/witness_B_mu1.125_L7.4375.json",
+   "r": "1157/2000",
+   "s": "7289/10000",
+   "W": 4,
+   "u": [
+    "17/16",
+    "9/8"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.125_L8.3125.json",
+   "witness": "exact/octave/witness_B_mu1.1875_L7.875.json",
+   "r": "569/1000",
+   "s": "723/1000",
+   "W": 4,
+   "u": [
+    "9/8",
+    "19/16"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.1875_L8.75.json",
+   "witness": "exact/octave/witness_BBC_mu1.25_L8.3125.json",
+   "r": "5663/10000",
+   "s": "3759/10000",
+   "W": 7,
+   "u": [
+    "19/16",
+    "5/4"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.25_L9.1875.json",
+   "witness": "exact/octave/witness_BBC_mu1.3125_L8.75.json",
+   "r": "5597/10000",
+   "s": "1917/5000",
+   "W": 11,
+   "u": [
+    "5/4",
+    "21/16"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.3125_L9.625.json",
+   "witness": "exact/octave/witness_BBC_mu1.375_L9.1875.json",
+   "r": "691/1250",
+   "s": "3741/10000",
+   "W": 10,
+   "u": [
+    "21/16",
+    "11/8"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.375_L10.0625.json",
+   "witness": "exact/octave/witness_BC_mu1.4375_L9.625.json",
+   "r": "1093/2000",
+   "s": "2567/5000",
+   "W": 12,
+   "u": [
+    "11/8",
+    "23/16"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.4375_L10.5.json",
+   "witness": "exact/octave/witness_BC_mu1.5_L10.0625.json",
+   "r": "2711/5000",
+   "s": "5143/10000",
+   "W": 15,
+   "u": [
+    "23/16",
+    "3/2"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.5_L10.9375.json",
+   "witness": "exact/octave/witness_BC_mu1.5625_L10.5.json",
+   "r": "5359/10000",
+   "s": "5067/10000",
+   "W": 14,
+   "u": [
+    "3/2",
+    "25/16"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.5625_L11.375.json",
+   "witness": "exact/octave/witness_BC_mu1.625_L10.9375.json",
+   "r": "1071/2000",
+   "s": "1249/2500",
+   "W": 11,
+   "u": [
+    "25/16",
+    "13/8"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.625_L11.8125.json",
+   "witness": "exact/octave/witness_BCC_mu1.6875_L11.375.json",
+   "r": "2689/5000",
+   "s": "3537/10000",
+   "W": 12,
+   "u": [
+    "13/8",
+    "27/16"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.6875_L12.25.json",
+   "witness": "exact/octave/witness_BCC_mu1.75_L11.8125.json",
+   "r": "347/625",
+   "s": "1783/5000",
+   "W": 7,
+   "u": [
+    "27/16",
+    "7/4"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.75_L12.6875.json",
+   "witness": "exact/octave/witness_BCC_mu1.8125_L12.25.json",
+   "r": "5697/10000",
+   "s": "889/2500",
+   "W": 5,
+   "u": [
+    "7/4",
+    "29/16"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.8125_L13.125.json",
+   "witness": "exact/octave/witness_C_mu1.875_L12.6875.json",
+   "r": "577/1000",
+   "s": "1413/2000",
+   "W": 5,
+   "u": [
+    "29/16",
+    "15/8"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.875_L13.5625.json",
+   "witness": "exact/octave/witness_C_mu1.9375_L13.125.json",
+   "r": "5769/10000",
+   "s": "899/1250",
+   "W": 8,
+   "u": [
+    "15/8",
+    "31/16"
+   ]
+  },
+  {
+   "certificate": "exact/octave/certificate_memory_mu1.9375_L14.json",
+   "witness": "exact/octave/witness_C_mu2_L13.5625.json",
+   "r": "1147/2000",
+   "s": "7319/10000",
+   "W": 14,
+   "u": [
+    "31/16",
+    "2"
+   ]
+  }
+ ]
+}

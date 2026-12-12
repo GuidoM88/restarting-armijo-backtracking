@@ -1,0 +1,2 @@
+rule,mu,L,prefix,cycle,period,period_iterations,period_trials,feasible,repetitions,rho,rho_previous,values,inaccurate_solutions
+restart,1.0,10.0,,2 2 3 2 3,0R 1R 2A 0R 1R 2A 0R 1R 2R 3A 0R 1R 2A 0R 1R 2R 3A,5,17,True,4,0.10697741094833486,0.10719536632620495,1 0.110681858 0.0118270637 0.00126780643 0.00013562665,0
